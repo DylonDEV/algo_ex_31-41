@@ -14,7 +14,6 @@ Este repositório contém a resolução dos exercícios de 31 a 41 da disciplina
 ## Tecnologias
 
 -   HTML
--   CSS
 -   JavaScript
 
 ## Como usar
